@@ -17,6 +17,13 @@ I'm a curious young developer who enjoys turning ideas into useful, thoughtful p
 
 I'm deepening my understanding of machine learning and building projects that bring together great user experiences and practical AI. I learn by making things, experimenting, and improving with each project.
 
+### GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prince-sibs&show_icons=true&theme=tokyonight&hide_border=true" alt="Prince's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prince-sibs&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
+
 ### Let's connect
 
 Interested in a project, collaboration, or sharing ideas? Reach out:
